@@ -2,7 +2,7 @@
 title: "CSAPP - 01"
 date: "2026-11-23"
 category: ""
-subCategory: "ComputerSystems"
+subCategory: ""
 tags: ["csapp", "computer-systems", "byte", "hexadecimal"]
 slug: "csapp-byte-hex"
 ---
