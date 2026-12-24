@@ -38,7 +38,7 @@ export const resumeData: ResumeData = {
     github: 'github.com/cao0085',
   },
   summary:
-    'Full-stack engineer who works well solo or in a team, with a solid grasp of business system logic, and enjoys connecting ideas across domains. Learns whatever the project needs.',
+    'Full-stack software engineer building commercial web applications with C#/.NET and modern front-end frameworks (Angular, React, Vue), with a solid foundation in system design and algorithms. Able to communicate and collaborate effectively with clients and cross-functional teams.',
   objective:
     'Seeking a Full-Stack / Backend Developer role with opportunities to work on challenging technical problems and grow with the team.',
   education: [
