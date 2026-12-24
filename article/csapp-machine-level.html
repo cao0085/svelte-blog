@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="../favicon.png" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		
+		<link href="../_app/immutable/assets/0.BlKtvRjo.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/2.BJ2Spu6U.css" rel="stylesheet">
+		<link href="../_app/immutable/assets/4.B8RFDSjp.css" rel="stylesheet">
+		<link rel="modulepreload" href="../_app/immutable/entry/start.BWCQtERh.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/Dse4UeuR.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/BxOgAoW7.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/DAnqEhCS.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/BDX4IZBu.js">
+		<link rel="modulepreload" href="../_app/immutable/entry/app.Dx76mpZi.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/Dp1pzeXC.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/BQ5ZXmzn.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/TMkMnSgz.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/DiyS51Ys.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/BE2FaABz.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/CtMZXga1.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/C0sOZT90.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/CnCFSxla.js">
+		<link rel="modulepreload" href="../_app/immutable/nodes/0.CMQHbrm6.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/3tIL2OQ4.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/DTTNZ0rT.js">
+		<link rel="modulepreload" href="../_app/immutable/nodes/2.CoVRvptm.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/CL3wCAOT.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/edu4luwr.js">
+		<link rel="modulepreload" href="../_app/immutable/chunks/D_HZP79T.js">
+		<link rel="modulepreload" href="../_app/immutable/nodes/4.D2mIuT6r.js">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents"><!--[--><!--[--><!----><div class="app svelte-1t5f27d"><header class="svelte-1wpzjs"><div class="title svelte-1wpzjs"></div></header><!----> <main class="svelte-1t5f27d"><!--[--><!----><div class="left-panel-bg svelte-erh8se"><canvas class="svelte-19079rx"></canvas><!----></div> <div class="article-layout svelte-erh8se"><aside class="svelte-erh8se"><nav class="svelte-fxo4lv"><h2 class="svelte-fxo4lv"></h2> <!--[--><section class="svelte-fxo4lv"><button class="category-toggle svelte-fxo4lv" aria-expanded="true"><span class="arrow svelte-fxo4lv open">›</span> Software</button> <!--[--><div class="slide-content svelte-fxo4lv"><!--[--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> Backend</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> NYCU Algorithm</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> Communications</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> Side Project</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> How-To</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> AudioTech</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> Angular20</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> DevOps</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> Algorithm</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> DataStorage</button> <!--[!--><!--]--><!--]--><!--[!--><button class="sub-toggle svelte-fxo4lv"><span class="arrow svelte-fxo4lv">›</span> Frontend</button> <!--[!--><!--]--><!--]--><!--]--></div><!--]--></section><!--]--></nav><!----></aside> <main class="svelte-erh8se"><!----><!----><!--[--><article class="prose mx-auto"><div class="article-header svelte-e5b4xr"><h1 class="svelte-e5b4xr">CSAPP - 02</h1> <p class="svelte-e5b4xr">2026-11-23</p></div> <section class="article-body svelte-e5b4xr"><!----><h6>《Computer Systems: A Programmer’s Perspective》第三章</h6> <hr/> <h3>Compilation</h3> <p>CPU 看不懂 C，程式要經過幾層翻譯才會變成晶片能執行的指令：</p> <pre class="language-text"><!----><code class="language-text">C 原始碼
+  ↓ 編譯器（compiler）
+組合語言（assembly）：pushl、movl、addl...
+  ↓ 組譯器（assembler）、連結器（linker）
+機器碼（machine code）：純 0 / 1，CPU 真正執行的指令</code><!----></pre> <p>組合語言可以看成機器碼的人類可讀版，兩者幾乎一對一對應。反過來也可以用反組譯器（disassembler，例如 <code>objdump</code>）把執行檔還原成組合語言，逆向工程或查線上 bug 就是在做這件事。</p> <p>編譯時可以指定最佳化等級：</p> <pre class="language-text"><!----><code class="language-text">gcc -O0   不最佳化，開發除錯用
+gcc -O2   最佳化，正式上線用</code><!----></pre> <p>最佳化會讓程式跑得更快，但代價是編譯時間變長，而且很難除錯。編譯器會把變數放進暫存器、展開迴圈、重排指令順序，用 debugger 單步執行時會看到程式碼跳來跳去，變數也可能被最佳化掉。</p> <hr/> <h3>Data Formats</h3> <p>在底層沒有 <code>int</code>、<code>char</code> 這些名字，CPU 只認得這次要處理幾個 byte，組合語言用指令後綴來表示：</p> <table><thead><tr><th>C 型別</th><th>大小</th><th>Intel 名稱</th><th>後綴</th><th>例子</th></tr></thead><tbody><tr><td>char</td><td>1 byte</td><td>byte</td><td>b</td><td><code>movb</code></td></tr><tr><td>short</td><td>2 bytes</td><td>word</td><td>w</td><td><code>movw</code></td></tr><tr><td>int / long / 指標</td><td>4 bytes</td><td>double word</td><td>l</td><td><code>movl</code></td></tr></tbody></table> <p><code>movb</code>、<code>movw</code>、<code>movl</code> 都是搬資料（mov），差別只在一次搬幾個 byte。</p> <p>這裡的 word 是 2 bytes，跟前面說的字長不同。因為 Intel 從 16 位元的 8086 一路向下相容過來，所以 16 bits 叫 word，32 bits 反而叫 double word。</p> <hr/> <h3>Arithmetic &amp; Control</h3> <p>這部分組合語言細節很多，先記對寫程式有影響的幾個觀念。</p> <p>運算速度不一樣：加法、位移很快，乘法比較慢，除法最慢。所以編譯器會把 <code>x * 10</code> 這種乘以常數的運算改寫成位移加法，直接寫就好，不用自己手動優化。</p> <p>CPU 看不懂 <code>if</code>、<code>for</code>、<code>switch</code>，底層只有「比較 → 設定旗標 → 決定要不要跳（jump）」：</p> <pre class="language-text"><!----><code class="language-text">if / else   → 比較後跳到不同位置
+for / while → 先判斷一次要不要進去，之後用 do-while 的形式重複跳回開頭
+switch      → 條件值集中時，編譯器會建一張跳轉表（jump table），用值當索引直接跳過去</code><!----></pre> <p>所以 <code>switch</code> 分支很多時通常比一長串 <code>if-else</code> 快，一個是 O(1) 查表，一個是 O(n) 逐條比較。</p> <p>跳躍的代價在於分支預測（branch prediction）：CPU 為了不等條件算完，會先猜一條路提前執行，猜錯就要整個清掉重來。所以條件越好猜（例如大部分時候都成立），程式就越快；簡單的二選一（<code>x = cond ? a : b</code>）編譯器有機會翻成不需要跳躍的條件傳送指令（cmov），直接避開猜錯的風險。</p> <hr/> <h3>Procedures</h3> <p>以下面程式碼為例，CPU 只會一行一行往下執行，所以 <code>main</code> 呼叫 <code>add</code>，實際上就是跳去執行 <code>add</code> 那段程式碼，做完再跳回來。
+這樣一跳一回會遇到三個問題要解決：</p> <ol><li>參數 3 和 5 要放哪裡，<code>add</code> 才拿得到？</li> <li><code>add</code> 做完要跳回哪裡？CPU 自己不會記得是從哪一行跳過來的</li> <li><code>add</code> 的 <code>sum</code> 要放哪裡，才不會蓋掉 <code>main</code> 的 <code>x</code>？</li></ol> <pre class="language-c"><!----><code class="language-c"><span class="token keyword">int</span> <span class="token function">add</span><span class="token punctuation">(</span><span class="token keyword">int</span> a<span class="token punctuation">,</span> <span class="token keyword">int</span> b<span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+    <span class="token keyword">int</span> sum <span class="token operator">=</span> a <span class="token operator">+</span> b<span class="token punctuation">;</span>
+    <span class="token keyword">return</span> sum<span class="token punctuation">;</span>
+<span class="token punctuation">&#125;</span>
+
+<span class="token keyword">int</span> <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+    <span class="token keyword">int</span> x <span class="token operator">=</span> <span class="token function">add</span><span class="token punctuation">(</span><span class="token number">3</span><span class="token punctuation">,</span> <span class="token number">5</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token function">printf</span><span class="token punctuation">(</span><span class="token string">"%d"</span><span class="token punctuation">,</span> x<span class="token punctuation">)</span><span class="token punctuation">;</span>   <span class="token comment">// add 做完要回到這裡</span>
+<span class="token punctuation">&#125;</span></code><!----></pre> <p>先回答一個關鍵問題：什麼時候 push、什麼時候 pop，是誰決定的？</p> <p>答案是編譯器。CPU 不會自己判斷，它只是一條一條執行指令。編譯器在翻譯 C 的時候，就已經把「放參數」、「留空間給區域變數」、「收掉空間」這些動作，全部寫成指令放進程式裡了：</p> <pre class="language-text"><!----><code class="language-text">main 翻出來的指令            add 翻出來的指令
+─────────────────           ─────────────────
+push 5                      留一格給 sum
+push 3                      讀 a、b 進暫存器，相加
+call add                    結果寫進 sum
+把 %eax 存進 x               讀 sum，放進 %eax
+收掉 3、5                    收掉 sum 那格
+                            ret</code><!----></pre> <p>所以下面的流程，其實就是 CPU 照著這張表一條一條執行。每一步左邊是正在執行的指令，右邊是執行完的樣子（棧往下畫，越下面越新；<code>%esp</code> 是書籤，指著最新的那一格）：</p> <ol><li><p><code>push 5</code>、<code>push 3</code>（main）：書籤往下移，把值寫進去。5 和 3 是寫在指令裡的常數</p> <pre class="language-text"><!----><code class="language-text">棧                       %eax
+│ 5 │
+│ 3 │ ← %esp</code><!----></pre></li> <li><p><code>call add</code>（main）：把「回 main 的位置」push 進去，然後跳到 <code>add</code> 的第一條指令</p> <pre class="language-text"><!----><code class="language-text">│ 5            │
+│ 3            │
+│ 回 main 的位置 │ ← %esp</code><!----></pre> <p>CPU 自己不會記得從哪裡來，所以要先記下來，這是整個機制的核心。</p></li> <li><p>留一格給 sum（add）：書籤往下移一格，先把位置占好</p> <pre class="language-text"><!----><code class="language-text">│ 5            │
+│ 3            │
+│ 回 main 的位置 │
+│ sum = ?      │ ← %esp</code><!----></pre></li> <li><p>讀 a、b 相加，寫進 sum（add）：參數就在「回 main 的位置」上面，從書籤往上數幾格就拿得到。CPU 只能在暫存器裡算，所以先讀進暫存器，算出 8 再寫回 <code>sum</code> 那格</p> <pre class="language-text"><!----><code class="language-text">│ 5            │ → 讀進暫存器
+│ 3            │ → 讀進暫存器，相加得 8
+│ 回 main 的位置 │
+│ sum = 8      │ ← %esp       ← 8 寫回這裡</code><!----></pre></li> <li><p>讀 sum，放進 %eax（add）：這一行對應 <code>return sum</code>。回傳值固定放在 <code>%eax</code>，<code>main</code> 回來後只會去那裡拿</p> <pre class="language-text"><!----><code class="language-text">│ 5            │              %eax = 8
+│ 3            │
+│ 回 main 的位置 │
+│ sum = 8      │ ← %esp</code><!----></pre></li> <li><p>收掉 sum 那格（add）：書籤往上移一格。8 沒有被清掉，只是在書籤外面，當作空的</p> <pre class="language-text"><!----><code class="language-text">│ 5            │              %eax = 8
+│ 3            │
+│ 回 main 的位置 │ ← %esp
+│ 8            │   ← 書籤外，之後會被別人蓋掉</code><!----></pre> <p>一定要先收掉 <code>sum</code>，書籤才會回到「回 main 的位置」，下一步的 <code>ret</code> 才讀得到。</p></li> <li><p><code>ret</code>（add）：pop 出「回 main 的位置」，跳回去</p> <pre class="language-text"><!----><code class="language-text">│ 5 │                         %eax = 8
+│ 3 │ ← %esp</code><!----></pre> <p>「結束」不是被偵測出來的，而是 <code>add</code> 的最後一條指令 <code>ret</code> 自己把 CPU 帶回 <code>main</code>。</p></li> <li><p>把 %eax 存進 x、收掉 3、5（main）：拿到結果後，<code>main</code> 把自己放的參數收掉，書籤回到呼叫前的位置</p> <pre class="language-text"><!----><code class="language-text">│   │ ← %esp                  x = 8</code><!----></pre></li></ol> <p>整個過程只有一條線，<code>add</code> 在執行的時候 <code>main</code> 並沒有在跑，只是停在 <code>call</code> 那一行，等 <code>ret</code> 把 CPU 帶回來。</p> <p>收的順序也一定跟放的相反（sum → 回 main 的位置 → 3、5），因為只能從最新的那一格往回收。誰放的就誰收：<code>sum</code> 是 add 的，add 收；回 main 的位置是 <code>call</code> 放的，<code>ret</code> 收；3、5 是 main 放的，main 收。</p> <p>回頭看，這塊記憶體的用法很固定：新的東西永遠接在最後面，拿也永遠從最後面拿，越晚放的越早拿，就像一疊便條紙。這種結構就叫棧（stack），<code>%esp</code> 這根書籤就是 stack pointer，放一筆叫 push，拿一筆叫 pop。</p> <p>每次呼叫函式在棧上用掉的那一塊（回去的位置、區域變數等），叫做棧幀（stack frame），每呼叫一次就多接一塊，return 就收掉一塊。</p> <p>最後補充一點：上面的圖往下畫，剛好對應實際的情況，棧在記憶體裡是從高地址往低地址長的，越晚放的地址越小。</p> <hr/> <h4>%ebp 與暫存器約定</h4> <p>上面的流程省略了兩個細節。</p> <p>第一個是 <code>%ebp</code>。<code>%esp</code> 會一直跟著 push / pop 移動，用它來找參數很麻煩，所以函式一開始會用另一個暫存器 <code>%ebp</code> 釘住自己棧幀的起點，之後找東西都是「從 <code>%ebp</code> 往上數幾格」。 <code>%ebp</code> 本身也要先存進棧裡，函式結束時再還原，不然回到 <code>main</code> 時 <code>main</code> 的釘子就不見了。</p> <p>第二個是暫存器的分工。暫存器只有幾個，<code>main</code> 和 <code>add</code> 都要用，如果 <code>main</code> 把算到一半的值放在暫存器裡，<code>add</code> 一用就蓋掉了，所以約定好兩種：</p> <ul><li>有些暫存器 <code>add</code> 可以隨便用，<code>main</code> 在意裡面的值就要自己在呼叫前先存到棧上</li> <li>有些暫存器 <code>add</code> 想用的話，要先自己存起來，用完再還原</li></ul> <p>說穿了就是在分誰負責備份，而備份的地方一樣是棧。</p> <hr/> <h4>實際影響</h4> <p>懂了上面的流程，這幾個常見現象就很直覺：</p> <ul><li>遞迴：每呼叫一次自己就多疊一塊棧幀，所以每一層的變數互不干擾；但疊太多層把棧空間用完，就是 stack overflow</li> <li>尾遞迴：如果最後一步只是 <code>return f(n - 1)</code>，自己這層已經沒事要做了，編譯器可以重複使用同一塊棧幀，不用越疊越高（要看語言和編譯器支不支援）</li> <li>不能回傳區域變數的指標：函式 return 後那塊已經丟掉，下一個函式會在同一個位置寫別的東西，指標指到的就變成別人的資料</li> <li>區域變數很便宜：分配和釋放只是移動 <code>%esp</code>；heap 上的物件（<code>new</code>、<code>malloc</code>）要另外找空間，用完還要回收</li></ul> <p>一句話總結：函式呼叫就是在一疊便條紙上依序寫下「參數 → 回去的位置 → 自己的變數」，做完再一張張拿掉，照著「回去的位置」跳回去。</p><!----></section></article><!--]--><!----><!----></main></div><!----><!--]--><!----></main></div><!----><!--]--> <!--[!--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_1of7kcz = {
+						base: new URL("..", location).pathname.slice(0, -1),
+						assets: "/svelte-blog"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../_app/immutable/entry/start.BWCQtERh.js"),
+						import("../_app/immutable/entry/app.Dx76mpZi.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 2, 4],
+							data: [null,null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
